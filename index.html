@@ -37,6 +37,15 @@ a{color:#A9553A}a:hover{color:#7E3C27}
 .h1{font-size:clamp(52px,8.4vw,128px);line-height:.94;margin:0 0 36px;font-weight:330}
 .h1 em{font-style:italic;color:var(--gold);font-weight:300}
 .lead{font-size:clamp(19px,1.6vw,23px);line-height:1.55;max-width:34ch;color:#E4E0D8;margin:0 0 40px}
+.hero-cta{display:flex;flex-direction:column;align-items:flex-start;gap:24px}
+.hero-cta .dc{margin-top:0}
+.btn{white-space:nowrap}
+.t-short{display:none}
+@media (max-width: 620px){
+.hero-cta{align-items:stretch;gap:18px}
+.hero-cta .btn{justify-content:center;padding:0 20px}
+.t-long{display:none}.t-short{display:inline}
+}
 .arcs{position:absolute;inset:0;z-index:1;pointer-events:none}
 .arcs svg{position:absolute;right:-12%;top:-18%;width:78%;height:auto;opacity:.22}
 .stone-wrap{position:relative;display:flex;flex-direction:column;align-items:center}
@@ -232,9 +241,11 @@ fieldset{border:0;padding:0;margin:0}
 <div>
 <h1 class="h1 serif">Uw zorg,<br>met respect <em>overgenomen.</em></h1>
 <p class="lead">Het onderhouden van een graf kan emotioneel en praktisch zwaar zijn. Daarom neem ik die zorg graag van u over — met respect, aandacht en vakmanschap.</p>
-<a class="btn" href="#contact">Vraag vrijblijvend een offerte aan
+<div class="hero-cta">
+<a class="btn" href="#contact"><span class="t-long">Vraag vrijblijvend een offerte aan</span><span class="t-short">Vraag een offerte aan</span>
 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
-<br><a class="dc" href="tel:+31628711021" aria-label="Direct contact met Richard: bel +31 6 28 71 10 21"><img src="/richard.jpg" width="240" height="240" alt=""><span><small>Direct contact met Richard</small><b>+31 6 28 71 10 21</b></span></a>
+<a class="dc" href="tel:+31628711021" aria-label="Direct contact met Richard: bel +31 6 28 71 10 21"><img src="/richard.jpg" width="240" height="240" alt=""><span><small>Direct contact met Richard</small><b>+31 6 28 71 10 21</b></span></a>
+</div>
 </div>
 <div class="stone-wrap">
 <div class="stone" role="img" aria-label="Grafsteen met de tekst: omdat herinneringen verzorgd mogen blijven">
