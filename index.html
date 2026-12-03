@@ -387,7 +387,7 @@ fieldset{border:0;padding:0;margin:0}
 <p>Vertel kort om welk graf het gaat en wat u wenst. Ik neem persoonlijk contact met u op — telefonisch, of we spreken af bij u thuis, op kantoor of bij het graf.</p>
 <ul class="c-list">
 <li><span class="lbl">Telefoon</span><a href="tel:+31628711021">+31 6 28 71 10 21</a></li>
-<li><span class="lbl">E-mail</span><a href="mailto:richardgortemaker@hotmail.com">richardgortemaker@hotmail.com</a></li>
+<li><span class="lbl">E-mail</span><a href="mailto:richard@gvgortemaker.nl">richard@gvgortemaker.nl</a></li>
 <li><span class="lbl">Kantoor</span><a href="https://www.google.nl/maps/place/Nijverheidstraat+27,+7581+PV+Losser/@52.2506758,7.0102883,17z" target="_blank" rel="noopener">Nijverheidstraat 27, 7581 PV Losser</a></li>
 <li><span class="lbl">Werkgebied</span><span>Losser, Twente en Overijssel</span></li>
 </ul>
@@ -431,7 +431,7 @@ fieldset{border:0;padding:0;margin:0}
 <img class="logo" src="/logo.png" width="480" height="235" alt="Grafverzorging Gortemaker">
 <p>Nijverheidstraat 27, 7581 PV Losser · Grafverzorging in Losser, Twente en Overijssel · KvK 42138070</p>
 </div>
-<div class="foot-dc"><img src="/richard.jpg" width="240" height="240" alt="Richard Gortemaker"><div><span class="t">Direct contact met Richard</span><a href="tel:+31628711021">+31 6 28 71 10 21</a><a href="mailto:richardgortemaker@hotmail.com">richardgortemaker@hotmail.com</a></div></div>
+<div class="foot-dc"><img src="/richard.jpg" width="240" height="240" alt="Richard Gortemaker"><div><span class="t">Direct contact met Richard</span><a href="tel:+31628711021">+31 6 28 71 10 21</a><a href="mailto:richard@gvgortemaker.nl">richard@gvgortemaker.nl</a></div></div>
 </footer>
 </div>
 </section>
@@ -451,7 +451,7 @@ form.addEventListener('submit',function(e){
   if(fd.get('botcheck'))return;
   if(!fd.get('naam')||!fd.get('email')){showErr('Vul uw naam en e-mailadres in, dan neem ik contact met u op.');return}
   var key=(window.GG_CONFIG||{}).web3formsKey;
-  if(!key){showErr('Het formulier is nog niet gekoppeld. Bel of mail Richard direct: +31 6 28 71 10 21 of richardgortemaker@hotmail.com.');return}
+  if(!key){showErr('Het formulier is nog niet gekoppeld. Bel of mail Richard direct: +31 6 28 71 10 21 of richard@gvgortemaker.nl.');return}
   var data={access_key:key,subject:'Nieuwe aanvraag via de website – '+fd.get('naam'),from_name:'Website Grafverzorging Gortemaker',
     naam:fd.get('naam'),telefoon:fd.get('telefoon')||'-',email:fd.get('email'),replyto:fd.get('email'),
     begraafplaats:fd.get('begraafplaats')||'-',diensten:fd.getAll('dienst').join(', ')||'-',
