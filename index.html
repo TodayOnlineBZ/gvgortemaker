@@ -116,6 +116,13 @@ a{color:#A9553A}a:hover{color:#7E3C27}
 .plan h3{font-family:'Fraunces',serif;font-weight:400;font-size:34px;margin:0;line-height:1.1}
 .plan p{margin:0;color:#FBEDE4}
 .plan .ph{color:#fff;align-self:flex-start}
+.badge{align-self:flex-start;display:inline-block;padding:5px 12px;background:#FFE6CC;color:#7E3C27;font-size:14px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;border-radius:2px}
+.badge-o{background:transparent;color:#FFE6CC;border:1px solid rgba(255,230,204,.6)}
+.prices{list-style:none;margin:4px 0 0;padding:0;width:100%;max-width:340px}
+.prices li{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:9px 0;border-bottom:1px solid rgba(255,255,255,.22);font-size:17px;color:#FBEDE4}
+.prices li:last-child{border-bottom:0}
+.prices b{font-family:'Fraunces',Georgia,serif;font-weight:400;font-size:22px;color:#fff;white-space:nowrap}
+.price-note{margin:28px 0 0;font-size:16px;color:#FBEDE4;max-width:70ch}
 .winter{margin-top:64px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:28px;align-items:center;max-width:860px;padding-top:36px;border-top:1px solid rgba(255,255,255,.35)}
 .winter svg{width:56px;height:56px;color:#FFE6CC}
 .winter p{margin:0;font-size:20px;color:#fff}
@@ -330,7 +337,8 @@ fieldset{border:0;padding:0;margin:0}
 <div class="ptxt">
 <h3>Maandelijks</h3>
 <p>Voor wie het graf het hele jaar door verzorgd wil zien. Elke maand aandacht, met foto’s achteraf.</p>
-<span class="ph">prijs volgt</span>
+<span class="badge">20% korting</span>
+<ul class="prices" aria-label="Prijs per verzorging"><li><span>Alleen grafsteen</span><b>€ 28,-</b></li><li><span>Enkel graf</span><b>€ 52,-</b></li><li><span>Dubbel graf</span><b>€ 96,-</b></li><li><span>Dierengraf</span><b>€ 20,-</b></li></ul>
 </div>
 </div>
 <div class="plan rv">
@@ -340,7 +348,8 @@ fieldset{border:0;padding:0;margin:0}
 <div class="ptxt">
 <h3>Per kwartaal</h3>
 <p>Met de seizoenen mee: vier keer per jaar een verzorging, passend bij wisselende beplanting.</p>
-<span class="ph">prijs volgt</span>
+<span class="badge">10% korting</span>
+<ul class="prices" aria-label="Prijs per verzorging"><li><span>Alleen grafsteen</span><b>€ 31,50</b></li><li><span>Enkel graf</span><b>€ 58,50</b></li><li><span>Dubbel graf</span><b>€ 108,-</b></li><li><span>Dierengraf</span><b>€ 22,50</b></li></ul>
 </div>
 </div>
 <div class="plan rv">
@@ -350,10 +359,12 @@ fieldset{border:0;padding:0;margin:0}
 <div class="ptxt">
 <h3>Jaarlijks</h3>
 <p>Eén grondige verzorging per jaar, op een moment dat voor u belangrijk is.</p>
-<span class="ph">prijs volgt</span>
+<span class="badge badge-o">Vaste prijs</span>
+<ul class="prices" aria-label="Prijs per verzorging"><li><span>Alleen grafsteen</span><b>€ 35,-</b></li><li><span>Enkel graf</span><b>€ 65,-</b></li><li><span>Dubbel graf</span><b>€ 120,-</b></li><li><span>Dierengraf</span><b>€ 25,-</b></li></ul>
 </div>
 </div>
 </div>
+<p class="price-note rv">Prijzen per verzorging. Met een maandelijks abonnement krijgt u 20% korting, per kwartaal 10%. Jaarlijks betaalt u de vaste prijs.</p>
 <div class="winter rv">
 <svg viewBox="0 0 56 56" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M28 4v48M7 16l42 24M7 40l42-24"></path><path d="M22 8l6 6 6-6M22 48l6-6 6 6M5 23l8-1-3-7M51 33l-8 1 3 7M5 33l8 1-3 7M51 23l-8-1 3-7"></path></svg>
 <p>In de winter is de grond hard en kan vorst een graf zichtbaar doen achteruitgaan. Met een abonnement blijft het graf ook in die maanden in beeld — en hoeft u er zelf niet naar om te kijken.</p>
